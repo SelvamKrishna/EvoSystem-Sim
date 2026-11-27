@@ -33,7 +33,7 @@ class Player:
         self.id = player_id
         self.tokens: list[Token] = []
         self.captured: int = 0
-        self.energy: int = 25
+        self.energy: int = 10
 
     def add_energy(self) -> None:
         add_val = random.randrange(1, 6)
